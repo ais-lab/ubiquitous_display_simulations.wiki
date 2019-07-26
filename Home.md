@@ -5,8 +5,8 @@ Welcome to the ubiquitous_display_simulations wiki!
 
 推奨環境
 ---
-- **ubuntu16.04 + ROS kinetic**
-- **ubuntu18.04 + ROS melodic**
+- **ubuntu16.04 + ROS kinetic + GAZEBO 7**
+- **ubuntu18.04 + ROS melodic + GAZEBO 9**
 
 インストール方法
 ---
@@ -33,3 +33,9 @@ Welcome to the ubiquitous_display_simulations wiki!
   - test_wolrd_with_actor.launch
   - corridor_test.launch
   - corridor_test_with_actor.launch
+
+UDの制御方法
+---
+#### パンチルトを制御するトピック
+#### プロジェクタを制御するトピック
+#### youBotを制御するトピック
