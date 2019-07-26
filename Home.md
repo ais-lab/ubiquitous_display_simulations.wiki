@@ -9,6 +9,7 @@ Welcome to the ubiquitous_display_simulations wiki!
 - **ubuntu18.04 + ROS melodic + GAZEBO 9**
 
 インストール方法
+> 事前に [ubiquitous_display_description](https://github.com/ais-lab/ubiquitous_display_description) パッケージのインストールが必要です
 ---
 #### 1. ubuntu16.04 + ROS kinetic + GAZEBO 7
     cd {your_ws}/src
@@ -26,9 +27,10 @@ Welcome to the ubiquitous_display_simulations wiki!
 
 実行方法
 ---
+
     roslaunch ubiquitous_display_gazebo empty.launch
 
-- その他のworldファイル
+- **その他のworldファイル**
   - test_wolrd.launch
   - test_wolrd_with_actor.launch
   - corridor_test.launch
@@ -36,6 +38,13 @@ Welcome to the ubiquitous_display_simulations wiki!
 
 UDの制御方法
 ---
-#### パンチルトを制御するトピック
+#### パンを制御するトピック(ラジアン)
+/ubiquitous_display/pan_controller/command ([std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html))
+#### パンを制御するトピック(ラジアン)
+/ubiquitous_display/tilt_controller/command ([std_msgs/Float64](http://docs.ros.org/api/std_msgs/html/msg/Float64.html))
 #### プロジェクタを制御するトピック
+/ubiquitous_display/image ([std_msgs/Int32](http://docs.ros.org/api/std_msgs/html/msg/Int32.html))
+> 0 (プロジェクタOFF), 1~ (プロジェクタON)
+
 #### youBotを制御するトピック
+/cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html))
