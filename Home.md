@@ -9,8 +9,9 @@ Welcome to the ubiquitous_display_simulations wiki!
 - **ubuntu18.04 + ROS melodic + GAZEBO 9**
 
 インストール方法
-> 事前に [ubiquitous_display_description](https://github.com/ais-lab/ubiquitous_display_description) パッケージのインストールが必要です
 ---
+> 事前に [ubiquitous_display_description](https://github.com/ais-lab/ubiquitous_display_description) パッケージのインストールが必要です
+
 #### 1. ubuntu16.04 + ROS kinetic + GAZEBO 7
     cd {your_ws}/src
     git clone https://github.com/ais-lab/ubiquitous_display_simulations.git
