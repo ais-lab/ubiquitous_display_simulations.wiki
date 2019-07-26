@@ -19,6 +19,7 @@ Welcome to the ubiquitous_display_simulations wiki!
 #### 2. ubuntu18.04 + ROS melodic + GAZEBO 9
     cd {your_ws}/src
     git clone https://github.com/ais-lab/ubiquitous_display_simulations.git
+    cd ubiquitous_display_simulations
     git checkout develop-melodic
     cd ~/{your_ws}
     catkin_make
