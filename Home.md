@@ -49,3 +49,15 @@ UDの制御方法
 
 #### youBotを制御するトピック
 /cmd_vel ([geometry_msgs/Twist](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html))
+
+その他
+---
+- **ROS Kinetic** + **GAZEBO7** での依存パッケージ
+
+    $ sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers
+
+    $ sudo apt-get install ros-kinetic-gazebo-ros-control
+
+- **モデルの追加** を行う
+
+    hg clone https://bitbucket.org/osrf/gazebo_models ~/.gazebo/models
